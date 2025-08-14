@@ -1,0 +1,949 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+body {
+  background-color: #f8f9fa;
+   font-family: "Roboto", sans-serif;
+}
+
+/* Header Styles */
+.header {
+  background-color: #030000a8;
+  display:flex;
+  align-items: center;
+  justify-content: space-between;
+  /* padding: 4px 6px; */
+  /* box-shadow: 0 2px 10px rgba(0, 0, 0, 0.603); */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  
+}
+
+/* Logo */
+.logo img {
+    width: 128px;
+    height: 23px;
+    margin-left: 40px ;   
+}
+
+/* Nav Styles */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 15px;
+}
+
+.nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav ul li {
+  position: relative;
+  padding: 0.5rem;
+}
+
+
+.nav ul li a {
+  text-decoration: none;
+  font-size:14px;
+  color: whitesmoke;
+  font-weight: 900;
+  padding: 5px 4px;
+  display: block;
+  /* transition: color 0.3s ease; */
+}
+
+.nav ul li a:hover {
+  color:white;
+}
+
+/* Dropdown Menu Styles */
+.nav ul li ul {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #ffffff;
+  display: none;
+  flex-direction: column;
+  min-width: 200px;
+  z-index: 1;
+  gap: 0;
+  width: 250px;
+
+}
+
+.nav ul li:hover ul {
+  display: flex;
+  box-shadow: 4px 8x 25px rgba(0, 0, 0, 0.212);
+  margin: 0;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.nav ul li ul li {
+  padding: 0;
+}
+
+.nav ul li ul li a {
+  color: #333;
+  font-size: 14x;
+  font-weight: normal;
+  display: block;
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+
+}
+
+.nav ul li ul li a:hover {
+  background-color: #ddddddd7;
+  color: #000;
+  
+}
+
+/* Button Group */
+.btn-group {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-right: 50px;
+}
+
+
+.nav-item a {
+  color: white;
+}
+
+.nav-item a:hover{
+  color: white;
+}
+
+.modal-body ul li a {
+  text-decoration: none;
+  color: #062491fb;
+  font-weight: bold;
+  padding: 5px 0;
+  text-size-adjust: 5px;
+}
+
+.btn-group button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 0 10px;
+}
+
+.btn-group .login {
+  background-color: #888;
+  padding: 8px 18px;
+  border-radius: 5px;
+  font-weight: 900;
+  color: white;
+  font-size: 12px;
+}
+
+.btn-group .login:hover {
+  background-color: #888;
+  color: white;
+}
+
+/* Button Group */
+
+/* carousel-Slide */
+.carousel-inner img {
+  padding: 0;
+  margin: 0;
+  width: 1351px;
+  height: 700px;
+}
+
+
+
+/* carousel-Slide */
+
+main .text h1 {
+  min-width: 768px;
+  font-size: 2.80rem;
+  font-weight: 900;
+  opacity: 1;
+  text-align: center;
+  margin-top: 90px;
+}
+
+main .text p {
+  column-gap: 10px;
+  font-size: 22px;
+  font-weight: 400;
+  color: grey;
+  text-align: center;
+}
+
+.bike-card {
+  width: 600px;
+  background: #d9d9d9;
+  border-radius: 20px;
+  padding: 20px 10px;
+  text-align: center;
+  /* transition: transform 0.3s, box-shadow 0.3s; */
+}
+
+
+.bike-card a{
+  text-decoration: none;
+}
+
+.bike-card h5 {
+  font-weight: bold;
+  color: white;
+  background-color: transparent;
+  /* margin-bottom: 15px; */
+  text-transform: uppercase;
+}
+
+.bike-card img {
+  width: 100%;
+  /* height: 100%;  */
+   /* margin-bottom: 15px; */
+}
+
+.explore-link {
+  color: white;
+  font-weight: bold;
+  font-size: 0.85rem;
+  padding-top: 40px;
+}
+
+.explore-link .fa-chevron-right {
+  color: white;
+}
+.explore-link:hover {
+  color: white;
+}
+
+
+/* 1st Carousel Item Card  */
+.item { 
+  padding: 40px;
+  width: 20px;
+}
+
+.item .card-body {
+  width: 300px;
+  background: #d9d9d9;
+  border-radius: 40px;
+  padding: 20px 10px;
+  text-align: center;
+  /* transition: transform 0.3s, box-shadow 0.3s; */
+}
+
+.item h5 {
+  font-weight: 700;
+  font-size: 30px;
+  opacity: 1rem;
+  color: white;
+  background-color: transparent;
+  bottom: -25px;
+  text-transform: uppercase;
+}
+.item img{
+  width: 100%;
+}
+
+
+.item .card-text {
+  color: white;
+  font-weight: bold;
+}
+/* 1st Carousel Item Card  */
+
+/* Second Carousel Item card  */
+
+ .card5 {
+      text-align: center;
+      padding: 40px 0;
+    }
+    /* .card5 img {
+      max-width: 100%;
+      height: auto;
+    } */
+    .card-title {
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+    .bike-price {
+      color: #004aad;
+      font-weight: 400;
+      margin: 10px 0;
+    }
+    .bike-colors {
+      color: #444;
+      margin-bottom: 15px;
+    }
+    .explore-btn {
+      border: 1px solid #b9b9b9;
+      background-color: white;
+      color: #004aad;
+      text-decoration: none;
+      padding: 8px 20px;
+      border-radius: 50px;
+      font-weight: 900;
+      font-size: 0.75rem;
+    }
+    .explore-btn:hover {
+      /* background-color: #004aad; */
+      color:  #004aad;
+    }
+
+/* Second Carousel Item card  */
+
+
+
+/* Wear Helmet section  */
+
+.wear img{
+  margin: 40px;
+  width: 95%;
+  align-items: center;
+  
+}
+
+.helmet-section {
+  padding: 50px 30px;
+  background-color: #fff;
+}
+
+.helmet-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+}
+
+.helmet-left {
+  flex: 1;
+  min-width: 250px;
+}
+
+.helmet-left h1 {
+  font-size: 48px;
+  font-weight: 900;
+  color: #000;
+  line-height: 1.2;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.helmet-right {
+  flex: 2;
+  min-width: 300px;
+}
+
+.helmet-right p {
+  font-size: 18px;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.explore-link-10 {
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  color: #000;
+  border-bottom: 1px solid #000;
+  display: inline-block;
+  transition: color 0.3s;
+}
+
+.explore-link-10:hover {
+  color: black;
+  border-color: black;
+}
+/* Wear Helmet section  */
+
+
+section .text h1 { 
+  min-width: 768px;
+  font-size: 2.80rem;
+  font-weight: 900;
+  opacity: 1;
+  text-align: center;
+  margin-top: 90px;
+}
+
+/* feature_section  */
+
+.owl-dots, .owl-nav {
+    display: block !important;
+    opacity: 1;
+    visibility: visible;
+}
+
+ .feature_card{
+   width: 333px !important;
+   height: 440px !important;
+   background-color: #cf4848;
+   border: 1px solid gray;
+}
+
+/* feature_section  */
+
+/* first_caresoul_card */
+.first_caresoul_card .bike-card{
+   width: 245px;
+   height: 320px ;
+   /* overflow: hidden; */
+}
+.first_caresoul_card .bike-card img{
+   width: 100%;
+   object-fit:fill;
+   
+  
+}
+.first_caresoul_card .bike-card img{
+   width: 100%;
+   object-fit:fill;
+}
+/* first_caresoul_card */
+
+/* three_caresoul_card  */
+.item2 {
+  margin-top: 40px;
+  padding: 0 20px;
+}
+
+.item2 .card {
+  border: none;
+}
+
+.item2 .card-body img {
+  width: 340px;
+  height: 255px;
+}
+
+.view_shop{
+  text-align: center;
+}
+
+.view_shop a {
+  color: black;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.view_shop a:hover{
+  color: black;
+}
+/* three_caresoul_card  */
+
+/* iframe  */
+
+iframe {
+  margin-top: 40px;
+  width: 100%;
+  align-items: center;
+}
+/* iframe  */
+
+/* Third_caresoul_card */
+
+.card2 {
+  
+  
+}
+.card2 .card-body{
+   width: 250px;
+   margin: 0 auto;
+}
+.card2 .card-text{
+   text-align: center;
+   margin-bottom: 10px;
+}
+
+.bike-price-1 {
+  color: rgb(235, 67, 67);
+  font-weight: 400;
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.Bike-Price-strike {
+  color: #004aad;
+  font-weight: 400;
+  font-size: 17px ;
+  margin: 10px 0;
+}
+
+
+
+/* Third_caresoul_card */
+
+/* service centre */
+
+    .services-section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      /* height: 544px;
+      width: 1351px; */
+      padding: 80px 100px;
+      background-color: #0e1a47;
+      /* position: relative;
+      margin-top: 40px; */
+      
+    }
+
+    .services-text {
+      /* max-width: 500px; */
+      flex: 1;
+      padding-left: 50px;
+    }
+
+    .services-text h2 {
+      font-weight: 700;
+      color:#fafafa;
+      font-size: 1.875rem;
+      line-height: 2.25rem;
+      margin-top: -15px;
+      padding-bottom: 15px;
+    }
+
+    .services-text p {
+      font-size: 15px;
+      color: #fafafa;
+      margin-bottom: 25px;
+      line-height: 1.6;
+    }
+
+    .services-text button {
+      background-color: #0047bb;
+      border: 1px;
+      padding: 10px 25px;
+      color: white;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .services-text button:hover {
+      background-color: #0a2f69;
+      text-decoration: none;
+
+      /* color: white; */
+      border-color: 1px solid #0047bb;
+    }
+
+    .services-images {
+      /* position: relative;
+      width: 500px;
+      height: 630px; */
+      flex: 1;
+    }
+
+    .services-images img {
+      /* position: absolute;
+      max-width: 780px;
+      border-radius: 6px;
+      margin-top: 160px; */
+
+      width: 100%;
+      max-width: 600px;
+      border-radius: 4px;
+    }
+
+    .img1 {
+      /* align-items: center; */
+      width: 100%;
+      max-width: 600px;
+      border-radius: 4px;
+    }
+
+    @media (max-width: 768px) {
+      .services-section {
+        flex-direction: column;
+        padding: 40px 20px;
+      }
+
+      .services-text {
+        padding-left: 0;
+        text-align: center;
+        margin-top: 20px;
+      }
+
+      .services-images img {
+        max-width: 100%;
+      }
+    }
+/* service centre */
+
+/* Test Ride Section */
+
+     .test-ride-section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 50px;
+      background-color: #f8f8f8;
+    }
+
+    .test-ride-image {
+      flex: 1;
+    }
+
+    .test-ride-image img {
+      
+      width: 608px;
+      height: 343px;
+      border-radius: 4px;
+    }
+
+    .test-ride-content {
+      flex: 1;
+      padding-left: 60px;
+      
+    }
+
+    .test-ride-content h2 {
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 15px;
+    }
+
+    .test-ride-content p {
+      font-size: 16px;
+      font-weight: 400;
+      color: #666;
+      margin-bottom: 25px;
+      line-height: 1.6;
+    }
+
+    .test-ride-content button {
+      background-color: #0047bb;
+      color: white;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 10px 25px;
+      border: none;
+      text-decoration: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .test-ride-content button:hover {
+      /* background-color:  #0047bb; */
+      
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      .test-ride-section {
+        flex-direction: column;
+        padding: 40px 20px;
+      }
+
+      .test-ride-content {
+        padding-left: 0;
+        text-align: center;
+        margin-top: 20px;
+      }
+
+      .test-ride-image img {
+        max-width: 100%;
+      }
+    }
+/* Test Ride Section */
+
+
+/* dealer-locator-section */
+ .dealer-locator-section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 50px;
+      background-color: #f8f8f8;
+    }
+
+    .dealer-locator-image {
+      flex: 1;
+    }
+
+    .dealer-locator-image img {
+      width: 723px;
+      height: 408px;
+      border-radius: 4px;
+    }
+
+    .dealer-locator-content {
+      flex: 1;
+      padding-left: 60px;
+    }
+
+    .dealer-locator-content h2 {
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 15px;
+    }
+
+    .dealer-locator-content p {
+      font-size: 16px;
+      font-weight: 400;
+      color: #666;
+      margin-bottom: 25px;
+      line-height: 1.6;
+    }
+
+    .dealer-locator-content button {
+      background-color: #0047bb;
+      color: white;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 10px 25px;
+      border: none;
+      text-decoration: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .dealer-locator-content button:hover {
+      background-color: #003a9c;
+      text-decoration: none;
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      .dealer-locator-section {
+        flex-direction: column;
+        padding: 40px 20px;
+      }
+
+      .dealer-locator-content {
+        padding-left: 0;
+        text-align: center;
+        margin-top: 20px;
+      }
+
+      .dealer-locator-image img {
+        max-width: 100%;
+      }
+    }
+/* dealer-locator-section */
+
+/* news-card section  */
+
+.news-card {
+      border: none;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+    .news-card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+    }
+    .news-meta {
+      font-size: 14px;
+      color: #888;
+    }
+    .tag-pill {
+      border: 1px solid #888;
+      border-radius: 30px;
+      padding: 2px 12px;
+      font-size: 13px;
+      color: #444;
+    }
+    .news-title {
+      font-weight: 700;
+      color: #000;
+      font-size: 20px;
+    }
+    .news-text {
+      color: #555;
+      font-size: 15px;
+    }
+    .read-more {
+      font-weight: bold;
+      text-decoration: underline;
+      color: #000;
+      font-size: 14px;
+    }
+    .read-more:hover {
+      color: #000;
+    }
+    .read-more i {
+      margin-left: 4px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+/* news-card section  */
+
+
+/* Footer section */
+.footer {
+  background-color: #1c1c1c;
+  color: #fff;
+  padding: 40px 60px;
+  margin-top: 40px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-left {
+  max-width: 300px;
+}
+
+.suzuki-footer-logo {
+  width: 150px;
+  margin-top: -15px;
+  margin-left: -5px;
+  padding-bottom: 5px;
+}
+
+.footer-title {
+  font-weight: bold;
+  /* margin: 15px 0; */
+}
+
+.social-icons i {
+  font-size: 20px;
+  margin-right: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  padding: 8px;
+  
+}
+
+.hotline {
+  font-size: 20px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.hotline span {
+  color: #ffffff;
+}
+
+.footer-links {
+  display: flex;
+  gap: 60px;
+}
+
+.footer-links h4 {
+  margin-bottom: 10px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.footer-links li:hover {
+  color: #ddd;
+}
+
+hr {
+  border: 0.5px solid #444;
+  margin: 30px 0;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.payment-logos {
+  max-height: 50px;
+  width: 400px;
+}
+
+
+/* Footer section */
+
+/* class login button  */
+
+
+.login a, .services-text a, .test-ride-content a, .dealer-locator-content a, .explore-btn a, .social-icons a{
+   color: white;
+   text-decoration: none;
+}
+.login a:hover{
+   color: white;
+  
+   
+}
+
+
+/* owl nav button edit */
+
+.owl-nav i {
+  font-size: 8px;
+  color: #444343;
+  border: 1px solid rgb(230, 220, 220);
+  padding: 8px 10px;
+  border-radius: 40%; /* Makes it round */
+  transition: all 0.3s ease;
+  background-color: white transparent /* Optional: white background */
+}
+
+/* .owl-nav i:hover {
+  background-color: #333;
+  color: #fff;
+  border-color: #333;
+} */
+ .owl-stage{
+  display: flex;
+  gap: 1rem;
+  justify-content: space-around;
+  /* align-items: center; */
+ }
+ /* .card-content{
+  padding: 1rem;
+ } */
+ .card{
+  max-width: 400px;
+  border: none !important;
+ }
+ .card-meta{
+  margin-top: 1rem;
+ }

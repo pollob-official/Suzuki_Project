@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Suzuki Bangladesh | Suzuki Bangladesh ~ Clone Version</title>
+    <!-- css file link  -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- bootstrap cdn link -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"/>
+    <!-- font Awesome cdn link  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- favicon link -->  
+    <link
+      rel="shortcut icon" href="media/FavIcon_Suzuki.png" type="image/x-icon"/>
+
+    <!-- cdnjs search here: https://cdnjs.com/libraries/OwlCarousel2 
+      
+     1.owl.carousel.min.css
+     2.owl.theme.default.css
+     3.jquery.min.js -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+      integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.css"
+      integrity="sha512-OTcub78R3msOCtY3Tc6FzeDJ8N9qvQn1Ph49ou13xgA9VsH9+LRxoFU6EqLhW4+PKRfU+/HReXmSZXHEkpYoOA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+
+    <style>
+
+      .explore-btn1 {
+      border: 1px solid #b9b9b9;
+      background-color: white;
+      color: #004aad;
+      text-decoration: none;
+      padding: 3px 0;
+      margin: 0;
+      border-radius: 50px;
+      font-weight: 900;
+      font-size: 0.75rem;
+    }
+    .explore-btn1:hover {
+      /* background-color: #004aad; */
+      color:  #004aad;
+    }
+
+
+    </style>
+
+  </head>
+  <body>
+
+    <!-- Nav or Menu bar -->
+    <header class="header fixed-top">
+      <div class="logo">
+        <a href="Index.html"><img src="media/logoB.png" alt="Suzuki" /></a>
+      </div>
+
+      <nav class="nav m-0">
+        <ul class="m-0">
+          <li><a href="Bikes.html">Bikes</a></li>
+
+          <li>
+            <a href="#">Service <i class="fa-solid fa-angle-down"></i></a>
+            <ul class="dropdown_menu">
+              <li><a href="#">Service Packages</a></li>
+              <li><a href="#">Maintenance Schedule</a></li>
+              <li><a href="#">Warranty Policy</a></li>
+              <li><a href="#">Service Policy</a></li>
+              <li><a href="#">Free/Paid Service</a></li>
+              <li><a href="#">Pre Ride Check</a></li>
+              <li><a href="#">Tips & Training</a></li>
+            </ul>
+          </li>
+
+          <li>
+            <a href="#">Shop <i class="fa-solid fa-angle-down"></i></a>
+            <ul class="dropdown_menu">
+              <li><a href="#">All</a></li>
+              <li><a href="#">Genuine Parts</a></li>
+              <li><a href="#">Engine Oil</a></li>
+              <li><a href="#">Accessories</a></li>
+            </ul>
+          </li>
+
+          <li><a href="Dealer Locator.html">Dealer Locator</a></li>
+          <li><a href="Offers.html">Offers</a></li>
+          <li><a href="#">Life at Suzuki <i class="fa-solid fa-angle-down"></i></a>
+            <ul class="dropdown_menu">
+              <li><a href="#">Vacancies</a></li>
+              <li><a href="#">Culture</a></li>
+              <li><a href="#">News & Events</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Button Group  -->
+      <div class="btn-group">
+        <div class="nav-item">
+           <a class="nav-link" data-bs-toggle="modal" data-bs-target="#searchModal"><i class="fa-solid fa-magnifying-glass"></i></a>
+        </div>
+
+        <div>
+          <button><i class="fa-solid fa-bag-shopping"></i></button>
+        </div>
+
+        <div>
+          <button class="login"><a href="https://suzuki.com.bd/signin?goback=%2Fsignin?goback=%2F%3F">LOGIN</a></button>
+        </div>
+      </div>
+    </header>
+     <!-- Button Group  -->
+ 
+      <!-- Nav or Menu bar -->
+
+      <!-- Search Modal -->
+        <div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="false">
+          <div class="modal-dialog modal-fullscreen">
+            <div class="modal-content text-center">
+              <div class="modal-header border-0">
+                <h5 class="modal-title" id="searchModalLabel"></h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <div class="mb-4">
+            <!-- <button><i class="fas fa-search"></i></button> -->
+            <input type="text" class="form-control form-control-lg w-50 mx-auto text-center border-0" placeholder="🔍  Search for products...">
+                </div>
+                <ul class="list-unstyled">
+                  <li><a href="https://suzuki.com.bd/dealer" class="d-block"><h6><img src="media/Right Arrow.png" alt=""> Dealer Locator</h6></a></li>
+                <li><a href="https://suzuki.com.bd/contact" class="d-block"><h6><img src="media/Right Arrow.png" alt=""> Bike Finance</h6></a></li>
+                  <li><a href="https://suzuki.com.bd/warranty-policy" class="d-block"><h6><img src="media/Right Arrow.png" alt=""> Warranty Policy</h6></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Search Modal -->
+<br><br><br>
+
+<section class="container my-4">
+
+     <div class="d-flex justify-content-between align-items-center mb-3">
+    <button class="btn btn-outline-secondary">Filter</button>
+    <div class="d-flex align-items-center">
+      <label for="Select" class="me-5 mb-0">Sort By:</label>
+      <select id="sortSelect" class="form-select">
+        <option>Price Low to High</option>
+        <option>Price High to Low</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Bike Cards Grid -->
+  <div class="row g-4">
+    <!-- GIXXER 250 -->
+    <div class="col-md-4">
+      <div class="card5 h-100">
+        <img src="media/GIXXER 250.jpg" class="card-img-top" alt="GIXXER 250">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">GIXXER 250</h5>
+          <p class="bike-price">START FROM BDT 379,950<br><small class="bike-colors">2 colors available</small></p>
+          <a class="explore-btn1" href="#">EXPLORE BIKE &nbsp;<i class="fa fa-chevron-right"></i></a></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- GIXXER SF 250 -->
+    <div class="col-md-4">
+      <div class="card5 h-100">
+        <img src="media/GIXXER SF 250.jpg" class="card-img-top" alt="GIXXER SF 250">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">GIXXER SF 250</h5>
+          <p class="bike-price">START FROM BDT 429,950<br><small class="bike-colors">4 colors available</small></p>
+          <a class="explore-btn1" href="#">EXPLORE BIKE  &nbsp;<i class="fa fa-chevron-right"></i></a></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- GSX‑R150 -->
+    <div class="col-md-4">
+      <div class="card5 h-100">
+        <img src="media/GSX-R150.jpg" class="card-img-top" alt="GSX‑R150">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">GSX‑R150</h5>
+          <p class="bike-price">START FROM BDT 524,950<br><small class="bike-colors">2 colors available</small></p>
+          <a class="explore-btn1" href="#">EXPLORE BIKE  &nbsp;<i class="fa fa-chevron-right"></i></a></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- More models: GIXXER SF, GIXXER, MONOTONE, CLASSIC MATT, ACCESS 125, HAYATE EP -->
+    <div class="col-md-4">
+      <div class="card5 h-100">
+        <img src="media/GIXXER SF.jpg" class="card-img-top" alt="GIXXER SF">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">GIXXER SF</h5>
+          <p class="bike-price">START FROM BDT 349,950<br><small class="bike-colors">4 colors available</small></p>
+          <a class="explore-btn1" href="#">EXPLORE BIKE  &nbsp;<i class="fa fa-chevron-right"></i></a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card5 h-100">
+        <img src="media/GIXXER.jpg" class="card-img-top" alt="GIXXER">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">GIXXER</h5>
+          <p class="bike-price">START FROM BDT 249,950<br><small class="bike-colors">4 colors available</small></p>
+          <a class="explore-btn1" href="#">EXPLORE BIKE  &nbsp;<i class="fa fa-chevron-right"></i></a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card5 h-100">
+        <img src="media/GIXXER MONOTONE.jpg" class="card-img-top" alt="GIXXER MONOTONE">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">GIXXER MONOTONE</h5>
+          <p class="bike-price">START FROM BDT 205,950<br><small class="bike-colors">7 colors available</small></p>
+          <a class="explore-btn1" href="#">EXPLORE BIKE  &nbsp;<i class="fa fa-chevron-right"></i></a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card5 h-100">
+        <img src="media/GIXXER CLASSIC MATT.jpg" class="card-img-top" alt="GIXXER CLASSIC MATT">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">GIXXER CLASSIC MATT</h5>
+          <p class="bike-price">START FROM BDT 208,950<br><small class="bike-colors">2 colors available</small></p>
+          <a class="explore-btn1" href="#">EXPLORE BIKE  &nbsp;<i class="fa fa-chevron-right"></i></a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card5 h-100">
+        <img src="media/ACCESS 125.jpg" class="card-img-top" alt="ACCESS 125">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">ACCESS 125</h5>
+          <p class="bike-price">START FROM BDT 205,000<br><small class="bike-colors">3 colors available</small></p>
+          <a class="explore-btn1" href="#">EXPLORE BIKE  &nbsp;<i class="fa fa-chevron-right"></i></a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card5 h-100">
+        <img src="media/HAYATE EP.jpg" class="card-img-top" alt="HAYATE EP">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">HAYATE EP</h5>
+          <p class="bike-price">START FROM BDT 118,000<br><small class="bike-colors">4 colors available</small></p>
+          <a class="explore-btn1" href="#">EXPLORE BIKE  &nbsp;<i class="fa fa-chevron-right"></i></a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+   
+  <div class="col-md-4 visually-hidden">
+      <div class="card5 h-100">
+        <img src="media/GSX 125.jpg" class="card-img-top" alt="GSX 125">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">GSX 125</h5>
+          <p class="bike-price">START FROM BDT 141,950<br><small class="bike-colors">3 colors available</small></p>
+           <a class="explore-btn1" href="#">EXPLORE BIKE  &nbsp;<i class="fa fa-chevron-right"></i></a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Load More Button -->
+  <div class="text-center mt-4">
+    <button class="btn btn-outline-secondary">Load more</button>
+  </div>
+</section>
+
+
+
+ <!-- FOOTER START FROM HERE -->
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <img src="media/SUZUKI-FOOTER- LOGO.png" alt="Suzuki Logo" class="suzuki-footer-logo" />
+        <p class="footer-title">GET SOCIAL WITH SUZUKI</p>
+        <hr>
+        <div class="social-icons">
+           <a href="https://www.facebook.com/suzukibd"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/suzuki.bd/"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.youtube.com/@SuzukiMotorbikes-RMBL"><i class="fab fa-youtube"></i></a>
+           <a href="https://www.tiktok.com/@suzuki.bangladesh"><i class="fab fa-tiktok"></i></a>
+        </div>
+        <p class="hotline">Hotline: <span>16638</span></p>
+      </div>
+
+      <div class="footer-links">
+        <div>
+          <h4 class="heading">SUZUKI</h4>
+          <ul>
+            <li>Sitemap</li>
+            <li>About</li>
+            <li>Contact</li>
+            <li>Dealer</li>
+            <li>Services</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="heading">POLICY</h4>
+          <ul>
+            <li>Warranty Policy</li>
+            <li>Privacy Policy</li>
+            <li>Sales and Refunds</li>
+            <li>Service Policy</li>
+            <li>Shipping Policy</li>
+            <li>Payment Policy</li>
+            <li>Legal Policy</li>
+            <li>Terms & Condition</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <hr />
+
+    <div class="footer-bottom">
+      <p>© 2023–2025 RANCON MOTORBIKES LTD. <br>
+      <img src="media/Rancon footer-logo.jpg" alt="Rancon footer-logo" class="Rancon-logo"></p>
+      <img src="media/footer-payment-gateway.jpg" alt="Payment Logos" class="payment-logos" />
+    </div>
+  </footer>
+
+
+
+
+  <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- 4.owl.carousel.min.js -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
+      integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+</body>
+</html>
